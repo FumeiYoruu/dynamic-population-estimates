@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files
+*.parquet
+*.csv
+*.geojson
+*.json
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# Model checkpoints
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Logs and plots
+*.log
+*.png
+*.pdf
+*.svg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
